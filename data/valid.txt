@@ -1,0 +1,10 @@
+4
+A 3 Introduction to Programming
+B 3 Discrete Mathematics
+C 3 Data Structures
+D 3 Algorithms
+3
+0 2
+1 2
+2 3
+6

@@ -1,7 +1,7 @@
 # Đề tài 8: Lập kế hoạch học tập theo môn tiên quyết (Course Planning)
 
 - **Môn học:** Cấu trúc dữ liệu và Giải thuật (DSA)
-- **Lớp:** 08
+- **Lớp:** 01
 - **Nhóm:** 07
 
 ## Thành viên nhóm
